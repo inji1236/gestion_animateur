@@ -1,0 +1,19 @@
+<RCC>
+    <qresource prefix="/image">
+        <file>grafinji.jpg</file>
+        <file>deconnecter.png</file>
+        <file>search.png</file>
+        <file>modifier.png</file>
+        <file>plus.png</file>
+        <file>retour.png</file>
+        <file>avataricone.png</file>
+        <file>entonnoir.png</file>
+        <file>stopfiltre.png</file>
+        <file>photocv.jpg</file>
+        <file>salaireicone.jpg</file>
+        <file>supp.png</file>
+        <file>avatar.png</file>
+        <file>pdf.png</file>
+        <file>utilisateur (1).png</file>
+    </qresource>
+</RCC>
